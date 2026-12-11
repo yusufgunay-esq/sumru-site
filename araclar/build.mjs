@@ -14,6 +14,10 @@ const KOK_URL = 'https://yusufgunay-esq.github.io/sumru-site/';
 const INDIRME = 'https://github.com/yusufgunay-esq/sumru-site/releases/latest';
 const DEPO = 'https://github.com/yusufgunay-esq/sumru-site';
 const STUDIO = 'https://yusufgunay-esq.github.io/';
+const FIYAT_SAYFA = STUDIO + 'pricing/';
+const KOSULLAR = STUDIO + 'terms/';
+const GIZLILIK = STUDIO + 'privacy/';
+const IADE = STUDIO + 'refunds/';
 const SURUM = '0.1.0';
 const OLCUM_TARIHI = '22 November 2026';
 const BUGUN = new Date().toISOString().slice(0, 10);
@@ -116,8 +120,8 @@ const L = {
       ['Organization', '400 TL or 12 USD per device, per year', 'VAT excluded, minimum five devices. Five hundred devices or more, or a multi year term: ask for a quote.'],
       ['Schools and non profits', 'free or reduced on request', 'Granted in writing by the author. Apply with the organization name and the device count.'],
     ],
-    fiyatNot: 'The licence is a file your IT team puts in one folder, or adds from Settings. Nothing phones home and no popup interrupts anyone: the obligation is legal, not technical. Third party components and filter lists keep their own licences.',
-    fiyatCta: 'Ask about an Organization License',
+    fiyatNot: 'The licence is a file your IT team puts in one folder, or adds from Settings. Nothing phones home and no popup interrupts anyone: the obligation is legal, not technical. Paddle sells as the merchant of record, so it takes the payment, adds the tax that applies where you live, sends the invoice and handles refunds; ask within thirty days and the refund is full. Third party components and filter lists keep their own licences.',
+    fiyatCta: 'Organization licenses and terms',
 
     destekUst: 'Giving back',
     destekH: 'Instead of donations',
@@ -148,11 +152,12 @@ const L = {
 
     son: 'A browser by',
     sonMarka: 'Tern is Sumru on Turkish systems, and one person’s work.',
-    sonBasliklar: ['Get it', 'Read it', 'Elsewhere'],
+    sonBasliklar: ['Get it', 'Read it', 'Terms'],
     sonLinkler: {
       indir: 'Downloads and checksums', fiyat: 'What it costs', lisans: 'Licences and notices',
       marka: 'Trademark policy', olcum: 'How this was measured', kaynak: 'Source repository (view only)',
       studio: 'Günay Studio', destek: 'Where to give instead',
+      kosullar: 'Terms of service', gizlilik: 'Privacy policy', iade: 'Refund policy', kurumFiyat: 'Organization licenses',
     },
     telif: '© 2026 Yusuf Günay. All rights reserved. Sumru and Tern are trademarks of Yusuf Günay.',
     tane: 'This page sets no cookies and loads no third party script.',
@@ -227,8 +232,8 @@ const L = {
       ['Kurum', 'cihaz başına yılda 400 TL ya da 12 USD', 'Kdv hariç, en az beş cihaz. Beş yüz cihaz ve üzeri ya da çok yıllığı: fiyat isteyin.'],
       ['Okullar ve kâr amacı gütmeyenler', 'başvuruyla ücretsiz ya da indirimli', 'Yazar tarafından yazılı olarak verilir. Kurum adı ve cihaz sayısıyla başvurun.'],
     ],
-    fiyatNot: 'Lisans, BT’nizin tek bir klasöre koyduğu ya da Ayarlar’dan eklediği bir dosyadır. Eve telefon edilmez, uygulama içinden kimse rahatsız edilmez: yükümlülük teknik değil, hukuki. Üçüncü taraf bileşenler ve filtre listeleri kendi lisanslarında kalır.',
-    fiyatCta: 'Kurum lisansını sorun',
+    fiyatNot: 'Lisans, BT’nizin tek bir klasöre koyduğu ya da Ayarlar’dan eklediği bir dosyadır. Eve telefon edilmez, uygulama içinden kimse rahatsız edilmez: yükümlülük teknik değil, hukuki. Satışı Paddle yürütür: ödemeyi alır, bulunduğunuz yerde geçerli vergiyi ekler, faturayı keser ve iadeleri yönetir; otuz gün içinde isterseniz iade tamdır. Üçüncü taraf bileşenler ve filtre listeleri kendi lisanslarında kalır.',
+    fiyatCta: 'Kurum lisansları ve koşullar',
 
     destekUst: 'Karşılığında',
     destekH: 'Bağış yerine',
@@ -259,11 +264,12 @@ const L = {
 
     son: 'Bir tarayıcı:',
     sonMarka: 'Sumru, İngilizce sistemlerde Tern’dir; tek bir kişinin işidir.',
-    sonBasliklar: ['İndirin', 'Okuyun', 'Başka yerde'],
+    sonBasliklar: ['İndirin', 'Okuyun', 'Koşullar'],
     sonLinkler: {
       indir: 'İndirmeler ve toplamlar', fiyat: 'Ne kadar', lisans: 'Lisanslar ve bildirimler',
       marka: 'Marka politikası', olcum: 'Ölçümün yöntemi', kaynak: 'Kaynak deposu (yalnız görüntüleme)',
       studio: 'Günay Studio', destek: 'Bağış yerine nereye',
+      kosullar: 'Kullanım koşulları', gizlilik: 'Gizlilik politikası', iade: 'İade politikası', kurumFiyat: 'Kurum lisansları',
     },
     telif: '© 2026 Yusuf Günay. Tüm hakları saklıdır. Sumru ve Tern, Yusuf Günay’ın markalarıdır.',
     tane: 'Bu sayfa çerez koymaz ve üçüncü taraf betik yüklemez.',
@@ -492,7 +498,7 @@ function sayfa(t) {
       <tbody>${t.fiyatTablo.map(([a, f, s]) => `<tr><th scope="row">${esc(a)}</th><td class="rakam">${esc(f)}</td><td>${esc(s)}</td></tr>`).join('')}</tbody>
     </table>
     <p class="dipnot">${esc(t.fiyatNot)}</p>
-    <div class="dugmeler"><a class="dugme" href="https://github.com/yusufgunay-esq" rel="nofollow">${esc(t.fiyatCta)}<span class="ok" aria-hidden="true">&rarr;</span></a></div>
+    <div class="dugmeler"><a class="dugme" href="${FIYAT_SAYFA}" rel="nofollow">${esc(t.fiyatCta)}<span class="ok" aria-hidden="true">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -554,6 +560,15 @@ function sayfa(t) {
         <li><a href="#numbers">${esc(t.sonLinkler.olcum)}</a></li>
         <li><a href="${DEPO}">${esc(t.sonLinkler.kaynak)}</a></li>
         <li><a href="${STUDIO}">${esc(t.sonLinkler.studio)}</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="baslik">${esc(t.sonBasliklar[2])}</p>
+      <ul>
+        <li><a href="${KOSULLAR}">${esc(t.sonLinkler.kosullar)}</a></li>
+        <li><a href="${GIZLILIK}">${esc(t.sonLinkler.gizlilik)}</a></li>
+        <li><a href="${IADE}">${esc(t.sonLinkler.iade)}</a></li>
+        <li><a href="${FIYAT_SAYFA}">${esc(t.sonLinkler.kurumFiyat)}</a></li>
       </ul>
     </div>
   </div>

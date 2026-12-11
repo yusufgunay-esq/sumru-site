@@ -335,7 +335,7 @@ html.js .cubuk .dolum { transition: transform 950ms cubic-bezier(.2, .7, .2, 1);
 /* -------------------------------------------------------------- footer */
 .son { border-block-start: 1px solid var(--cizgi); padding-block: clamp(2.4rem, 6vw, 4rem) 3rem; }
 .son-izgara { display: grid; gap: 1.8rem; }
-@media (min-width: 52rem) { .son-izgara { grid-template-columns: 1.2fr 1fr 1fr; } }
+@media (min-width: 52rem) { .son-izgara { grid-template-columns: 1.15fr .95fr .95fr .85fr; } }
 .son ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
 .son a { text-decoration-color: var(--cizgi-guclu); text-underline-offset: 3px; font-size: .92rem; color: var(--murekkep-2); }
 .son a:hover { color: var(--murekkep); text-decoration-color: currentColor; }
