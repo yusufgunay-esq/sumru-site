@@ -163,7 +163,11 @@ a { color: inherit; }
 .dugme.mini { padding: .42rem .8rem; min-block-size: 34px; font-size: .84rem; font-weight: 500; }
 /* .menu a would otherwise repaint the button text to the muted ink */
 .menu a.dugme, .menu a.dugme:hover { color: var(--kagit); text-decoration: none; }
-@media (max-width: 62rem) { .menu .gizle-degil { display: none; } }
+@media (max-width: 62rem) {
+  .menu .gizle-degil { display: none; }
+  /* a backdrop blur is the most expensive thing on a phone and buys little at this size */
+  .ust { backdrop-filter: none; background: var(--kagit); }
+}
 @media (min-width: 62rem) { .ust .mini { margin-inline-start: .4rem; } }
 .ilerle {
   position: absolute; inset-block-end: -1px; inset-inline: 0; block-size: 2px;

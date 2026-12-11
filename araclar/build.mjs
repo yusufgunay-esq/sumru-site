@@ -128,7 +128,7 @@ const L = {
     sss: [
       ['Is Tern a new rendering engine?', 'No, and that is deliberate. Tern drives the browser engine Windows 11 already ships, so pages are laid out and painted exactly as they are in the browser that came with the system. Everything Tern is better at, memory, data, process count, startup, comes from refusing to download and refusing to start things.'],
       ['Where do my passwords live?', 'On this machine, in a vault sealed with a key derived by Argon2id and encrypted with AES-256-GCM. Autofill runs only on the exact site a record belongs to, only over HTTPS, only when every safety check passes, and it never submits a form for you.'],
-      ['Can I bring my bookmarks and passwords?', 'Yes. Export bookmarks as an HTML file and passwords as a CSV from your current browser, then read them from Settings in Tern. Tern writes both formats back out, so leaving later is just as easy.'],
+      ['Can I bring my bookmarks and passwords?', 'Yes. Export bookmarks as an HTML file and passwords as a CSV from your current browser, then read them from Settings in Tern. Bookmarks are written back out in the same HTML file, so leaving later is easy too.'],
       ['Does it block every ad?', 'It stops what the lists it carries cover, inside the engine, before the request leaves: on the news front page above that was 171 third party hosts down to 4. No blocker gets everything, and sites that live on advertising will still try.'],
       ['Why is it called Tern?', 'The tern is a seabird that barely weighs a hundred grams and flies from the Arctic to the Antarctic and back every year, the longest journey on the planet. Its Turkish name is sumru, so the browser opens as Sumru on Turkish systems and as Tern on English ones.'],
       ['Is the installer signed?', 'Not yet, and that is a licence decision rather than an oversight: the free signing programme this project would qualify for is reserved for open source licences, and Tern is deliberately closed. Every release ships a setup, a portable ZIP and SHA-256 checksums, so verify the checksum the first time.'],
@@ -239,7 +239,7 @@ const L = {
     sss: [
       ['Sumru yeni bir çizim motoru mu?', 'Hayır, bilinçli olarak değil. Sumru, Windows 11’in zaten kurduğu tarayıcı motorunu sürer; sayfalar sisteminizle birlikte gelen tarayıcıda nasıl dizilip boyanıyorsa birebir öyle çizilir. Bellek, veri, süreç sayısı ve açılışta iyi olan her şey, indirilmeyen ve başlatılmayan şeylerden gelir.'],
       ['Parolalarım nerede duruyor?', 'Bu bilgisayarda, Argon2id ile türetilen bir anahtar ve AES-256-GCM ile kilitli bir kasada. Doldurma yalnız kaydın ait olduğu tam adreste, yalnız https ile, tüm güvenlik denetimleri geçerse çalışır ve asla sizin yerinize formu göndermez.'],
-      ['Yer imlerimi ve parolalarımı getirebilir miyim?', 'Evet. Kullandığınız tarayıcıdan yer imlerini bir HTML dosyası, parolaları bir CSV dosyası olarak dışa aktarın; Sumru’da Ayarlar’dan içe aktarın. Sumru aynı iki biçimi dışa da yazar, sonra ayrılmak da aynı kadar kolaydır.'],
+      ['Yer imlerimi ve parolalarımı getirebilir miyim?', 'Evet. Kullandığınız tarayıcıdan yer imlerini bir HTML dosyası, parolaları bir CSV dosyası olarak dışa aktarın; Sumru’da Ayarlar’dan içe aktarın. Yer imleri aynı HTML dosyasıyla geri çıkar, sonra ayrılmak da kolaydır.'],
       ['Her reklamı engelliyor mu?', 'Taşıdığı listelerin kapsadıklarını, istek ağa çıkmadan, motorun içinde durdurur: yukarıdaki haber ana sayfasında bu, 171 üçüncü taraf adresin 4’e inmesi demek. Hiçbir engelleyici her şeyi yakalamaz; reklama dayanan siteler yine dener.'],
       ['Adı neden Sumru?', 'Sumru, yüz gramı ancak bulan bir deniz kuşudur; her yıl Kuzey Kutbu’ndan Güney Kutbu’na ve geri uyar, gezegendeki en uzun yolculuk budur. İngilizce adı tern olduğu için tarayıcı İngilizce sistemlerde Tern, Türkçe sistemlerde Sumru olarak açılır.'],
       ['Kurulum dosyası imzalı mı?', 'Henüz değil, ve bu bir ihmal değil lisans kararı: bu projenin başvurabileceği ücretsiz imza programı yalnız açık kaynak lisanslara açık, Sumru ise bilinçli olarak kapalı. Her sürümde bir kurulum, bir taşınabilir ZIP ve SHA-256 toplamları yayımlanır; ilk çalıştırmada toplamı denetleyin.'],
@@ -322,7 +322,7 @@ function sayfa(t) {
     {
       '@context': 'https://schema.org', '@type': 'SoftwareApplication',
       name: y === 'tr' ? 'Sumru' : 'Tern', url: t.kanon, description: t.desc,
-      image: KOK_URL + 'assets/img/og.png', screenshot: KOK_URL + 'assets/img/' + y + '/yeni.webp',
+      image: KOK_URL + 'assets/img/og-' + y + '.png', screenshot: KOK_URL + 'assets/img/' + y + '/yeni.webp',
       applicationCategory: 'BrowserApplication', operatingSystem: 'Windows 11 x64', softwareVersion: SURUM,
       downloadUrl: INDIRME, dateModified: BUGUN, inLanguage: ['en', 'tr'],
       license: y === 'tr' ? t.kanon + '#lisans' : t.kanon + '#license',

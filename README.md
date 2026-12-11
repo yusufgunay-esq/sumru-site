@@ -55,7 +55,7 @@ node <gunay-studio>/skills/tasarim/scripts/shoot.mjs http://127.0.0.1:4719/ --cr
 node <gunay-studio>/skills/tasarim/scripts/audit.mjs http://127.0.0.1:4719/
 ```
 
-Both language pages pass (2/2), with 0 console errors and 0 axe violations; mobile LCP is 1964 ms and CLS is 0. The audit checks `og:image` at its absolute production URL, so it reports a failure until the site is live; the files are 1200×630 per language. Expected GEO warnings: no `aggregateRating` (there are no real reviews yet, and inventing one is not allowed) and the same for the 404 page.
+Both language pages pass (2/2), with 0 console errors and 0 axe violations; on a throttled phone the LCP stays under 2.5 s and CLS is 0. The audit checks `og:image` at its absolute production URL, so it reports a failure until the site is live; the files are 1200×630 per language. Expected GEO warnings: no `aggregateRating` (there are no real reviews yet, and inventing one is not allowed) and the same for the 404 page.
 
 ## Publishing
 
