@@ -1,0 +1,8 @@
+node_modules/
+package-lock.json
+.shots/
+_serve.log
+_shoot.log
+_geo.log
+_audit.log
+*.log

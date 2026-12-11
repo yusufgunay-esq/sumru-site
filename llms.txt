@@ -1,0 +1,23 @@
+# Tern (Sumru)
+
+> Tern is a free, light browser for Windows 11 x64 by Yusuf Gunay (Gunay Studio). It drives the browser engine Windows 11 already ships and refuses to download or start everything else. Closed source, personal use free, organizations need an Organization License. No account, no telemetry, no ads, no cloud of ours.
+
+Measured against the browser that ships with Windows 11 on one laptop, same engine build, clean profiles, median of three runs, 22 November 2026: ten restored idle tabs 317 MB and 7 processes versus 599 MB and 21 processes; a Turkish news front page in fifteen seconds 3.3 MB and 112 requests and 12 hosts (4 third party) versus 47.5 MB and 560 requests and 180 hosts (171 third party); that front page ready to read in 4.7 s versus 11.9 s; a cold window in under a second (885 ms median).
+
+## Pages
+- [Tern (English)](https://yusufgunay-esq.github.io/sumru-site/): the product page: measurements, features, the complete list of network requests the browser can make, honest limits, Organization License pricing, FAQ, third party notices
+- [Sumru (Turkish)](https://yusufgunay-esq.github.io/sumru-site/tr/): the same page in Turkish, where the browser is called Sumru
+
+## Facts
+- Platform: Windows 11 x64 only
+- Engine: the browser engine that ships with Windows 11; pages render identically to it
+- Languages of the browser: Turkish (Sumru) and English (Tern), chosen from the system language
+- Price: personal use free; Organization License 400 TL (Turkiye) or 12 USD per device per year, VAT excluded, minimum five devices, 30 day evaluation; schools and non profits may apply for free
+- Downloads: GitHub Releases with SHA-256 checksums, setup plus portable ZIP, currently unsigned
+- Privacy: no telemetry, no account, no crash reporter; the only network requests are seven named services, each off by default
+- Passwords: local vault, Argon2id key derivation, AES-256-GCM, autofill only on the exact site over HTTPS
+- Translation: offline with Bergamot and Firefox Translations models, page text never leaves the machine
+- Backup: encrypted file in a folder you choose, no server of ours
+- Source: public repository for reading only (view only proprietary licence); no copying, redistribution, derivative works or AI/ML training
+- Trademarks: Sumru, Tern and the logo belong to Yusuf Gunay
+- Author: [Yusuf Gunay](https://yusufgunay-esq.github.io/), [Gunay Studio](https://yusufgunay-esq.github.io/)

@@ -1,0 +1,11 @@
+{
+  "name": "sumru-site",
+  "private": true,
+  "description": "Official product site of Tern (Sumru), the light browser for Windows 11. Static, English and Turkish.",
+  "scripts": {
+    "build": "node araclar/build.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}

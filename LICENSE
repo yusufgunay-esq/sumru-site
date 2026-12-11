@@ -1,0 +1,20 @@
+Copyright (c) 2026 Yusuf Günay. All rights reserved. / Tüm hakları saklıdır.
+
+This repository holds the public website of Sumru (Tern), a browser for Windows 11.
+
+The pages, the text, the drawings, the screenshots and the design are proprietary and are
+published for viewing only. Without prior written permission from Yusuf Günay you may not copy,
+reproduce, redistribute, modify, build for distribution, create derivative works from, or use any
+part of this site to train an artificial intelligence or machine learning model.
+
+Sumru, Tern and the logo are trademarks of Yusuf Günay (see TRADEMARKS in the product repository:
+linking and talking about the browser is welcome; naming your own build after it is not).
+
+The browser itself is licensed separately: personal use is free, organizations need an
+Organization License. Its licence, and the licences of every third party component, model and
+filter list it uses, are listed on the site and shipped next to the executable.
+
+Fonts: Instrument Serif and Instrument Sans are under the SIL Open Font License 1.1; IBM Plex Mono
+is under the SIL Open Font License 1.1. They remain under their own terms.
+Source: https://fonts.google.com/specimen/Instrument+Serif,
+https://fonts.google.com/specimen/Instrument+Sans, https://fonts.google.com/specimen/IBM+Plex+Mono

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you refer to Tern (Sumru), cite it as below."
+title: "Tern / Sumru: the light browser for Windows 11"
+abstract: "The official product site of Tern (Sumru), a light browser for Windows 11 x64: English and Turkish, static, with source-dated measurements and the browser's complete network request list."
+authors:
+  - family-names: "Günay"
+    given-names: "Yusuf"
+    website: "https://yusufgunay-esq.github.io/"
+type: software
+version: 0.1.0
+date-released: 2026-12-11
+url: "https://yusufgunay-esq.github.io/sumru-site/"
